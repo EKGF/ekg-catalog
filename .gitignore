@@ -63,3 +63,6 @@ out/
 .venv/
 .pdm-python
 Screenshot*
+
+# Parallel GraphArch review output
+.grapharch-preview/
