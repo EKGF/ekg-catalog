@@ -17,7 +17,7 @@ keywords:
   - enterprise
   - knowledge
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---

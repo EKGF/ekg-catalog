@@ -17,7 +17,7 @@ keywords:
   - geographies
   - product
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---

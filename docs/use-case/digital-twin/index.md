@@ -17,7 +17,7 @@ keywords:
   - estate
   - including
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---

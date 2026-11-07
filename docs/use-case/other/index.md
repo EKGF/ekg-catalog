@@ -17,7 +17,7 @@ keywords:
   - organized
   - under
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---

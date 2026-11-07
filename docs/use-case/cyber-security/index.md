@@ -17,7 +17,7 @@ keywords:
   - respond
   - incidents
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---
