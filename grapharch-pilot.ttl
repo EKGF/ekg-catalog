@@ -9,3 +9,7 @@
 <urn:catalog:profile> a ga:Profile; ga:style "ekgf"; ga:layout "documentation" .
 
 <urn:catalog:use-cases> a ga:Collector; ga:kind "authored-use-cases"; ga:source "docs/use-case" .
+
+# The original shared dictionary supplies semantic abbreviations to every output.
+<urn:catalog> ga:collector <urn:catalog:abbreviations> .
+<urn:catalog:abbreviations> a ga:Collector; ga:kind "abbreviation-file"; ga:source "abbreviations.md" .
