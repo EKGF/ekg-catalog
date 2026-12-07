@@ -1,2 +1,0 @@
-[console_scripts]
-generate-docs = docs.main:main
