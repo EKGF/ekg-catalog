@@ -17,7 +17,7 @@ keywords:
   - ownership
   - capital
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---

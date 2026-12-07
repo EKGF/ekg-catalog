@@ -1,0 +1,30 @@
+# GraphArch publication configuration for the EKG Use Case Catalog.
+# Tree diagrams are generated natively from authored use-case metadata; old generated SVGs are excluded.
+@prefix ga: <https://ekgf.org/ontology/grapharch#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+<urn:catalog> a ga:Project; ga:repository <https://github.com/EKGF/ekg-catalog>; ga:contentSource "docs"; ga:includeRoot "."; dct:title "EKG Use Case Catalog"; ga:target <urn:catalog:site>; ga:excludeSourcePath "use-case-tree-diagrams", "CNAME"; ga:collector <urn:catalog:nav>, <urn:catalog:use-cases> .
+<urn:catalog:nav> a ga:CollectorUse ; ga:collectorType ga:DocumentationNavigationCollector; ga:source "docs"; ga:navigationProfile <urn:catalog:profile> .
+<urn:catalog:site> a ga:Target; ga:scope <urn:catalog:scope>; ga:profile <urn:catalog:profile>; ga:renderer ga:WebsiteRenderer; ga:destination "catalog" .
+<urn:catalog:scope> a ga:Scope .
+<urn:catalog:profile> a ga:Profile; ga:theme ga:EkgfTheme ; ga:siteFooter <https://ekgf.org/ontology/grapharch/theme/ekgf#documentation-footer> ; ga:searchHighlight true; ga:sidebarFollowsTab true; ga:layout "documentation" .
+
+<urn:catalog:use-cases> a ga:CollectorUse ; ga:collectorType ga:AuthoredUseCasesCollector; ga:source "docs/use-case" .
+
+# The original shared dictionary supplies semantic abbreviations to every output.
+<urn:catalog> ga:collector <urn:catalog:abbreviations> .
+<urn:catalog:abbreviations> a ga:CollectorUse ; ga:collectorType ga:AbbreviationFileCollector; ga:source "abbreviations.md" .
+
+<urn:catalog:profile> ga:umbrella <https://ekgf.org/ontology/grapharch/theme/ekgf#umbrella> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#umbrella> ga:umbrellaMember <https://ekgf.org/ontology/grapharch/theme/ekgf#member-method>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-catalog>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-maturity>, <https://ekgf.org/ontology/grapharch/theme/ekgf#member-principles> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-method> a ga:UmbrellaMember ; dct:title "Method" ; ga:order 5 ;
+    dct:description "The Use Case Tree Method for designing and delivering enterprise knowledge graphs" ;
+    ga:url "https://method.ekgf.org/" ; ga:repository <https://github.com/EKGF/ekg-method> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-catalog> a ga:UmbrellaMember ; dct:title "Catalog" ; ga:order 6 ;
+    dct:description "A catalog of enterprise knowledge graph use cases" ;
+    ga:url "https://catalog.ekgf.org/use-case/client-360/" ; ga:repository <https://github.com/EKGF/ekg-catalog> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-maturity> a ga:UmbrellaMember ; dct:title "Maturity Model" ; ga:order 7 ;
+    dct:description "Assess and advance enterprise knowledge graph maturity" ;
+    ga:url "https://maturity.ekgf.org/" ; ga:repository <https://github.com/EKGF/ekg-maturity> .
+<https://ekgf.org/ontology/grapharch/theme/ekgf#member-principles> a ga:UmbrellaMember ; dct:title "Principles" ; ga:order 8 ;
+    dct:description "The principles behind enterprise knowledge graphs" ;
+    ga:url "https://principles.ekgf.org/principle/#10-principles" ; ga:repository <https://github.com/EKGF/ekg-principles> .

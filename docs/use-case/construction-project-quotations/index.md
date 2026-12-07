@@ -17,7 +17,7 @@ keywords:
   - large
   - projects
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---

@@ -17,7 +17,7 @@ keywords:
   - deliver
   - personalized
 is-part-of:
-  - ..
+  []
 is-used-in:
   []
 ---
