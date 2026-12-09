@@ -1,5 +1,6 @@
 ---
 title: Introduction
+nav_exclude: true
 description: >-
   Explore an example use case tree and see plans for reusable use
   cases, data products, datasets, ontologies, and taxonomies.
