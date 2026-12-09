@@ -1,3 +1,4 @@
+# Glossary
 
 - [EKG](ekg.md)
 - [EKG Platform](ekg-platform.md)
