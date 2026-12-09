@@ -69,7 +69,7 @@ jobs:
           test ! -e "$site/code" &&
           pdf=$(find "$site" -maxdepth 1 -name 'ekgf-ekg-catalog*.pdf') &&
           pdftotext -f 1 -l 1 "$pdf" cover.txt &&
-          grep -Fx 'EKG Use Case Catalog' cover.txt &&
+          grep -Fx 'EKG Catalog' cover.txt &&
           cp CNAME "$site/CNAME"
 
       - name: Retain the site for review and deployment
