@@ -1,23 +1,88 @@
 ---
+title: Introduction
+description: >-
+  Explore an example use case tree and see what the EKG Catalog aims
+  to share for reuse across enterprise knowledge graphs.
 hide:
   - navigation
   - toc
+grapharch:
+  hero: landing
+  feature_sections:
+    - what-the-catalog-aims-to-share
+    - examples-from-the-use-case-tree
 ---
 
-# Introduction
+# EKG Use Case Catalog
 
-Welcome to the use case catalog for the Enterprise Knowledge Graph.
+We’re building a hub where anyone who runs an enterprise knowledge
+graph (EKG) can find components to reuse across projects and
+organizations.
 
-This Catalog is a collection of all use cases that are being worked on
-are being discussed in the [EKGF](https://ekgf.org) community.
+Today, the example use case tree shows the kinds of use cases the
+Catalog aims to share.
 
-Besides all use cases, we have:
+[Explore the example use case tree](use-case/index.md)
+[See what we plan to share](#what-the-catalog-aims-to-share)
 
-- [Use Cases](use-case/index.md), comprehensive use case catalog
-- [Datasets](dataset/index.md), per use case
-- [Ontologies](ontology/index.md), per dataset and per use case
+## What the Catalog aims to share
 
-Reference data and shared concepts are now organized within use cases,
-particularly in the
-[Core Record Management](use-case/core-record-management/index.md) use
-case.
+### Reusable use cases
+
+Start from a use case another team has described and adapt it to your
+business. The Catalog will use the EKGF Use Case Tree Method and its
+supporting ontologies to describe those use cases.
+
+[Explore the Use Case Tree Method](https://method.ekgf.org/)
+
+### Data products and their definitions
+
+Reuse a data product where available, or use its definition to build
+one for your own data. The Catalog will use the DPROD ontology to
+describe data products.
+
+[Explore DPROD](https://ekgf.org/dprod)
+[See the planned data product listing](dataset/index.md)
+
+### Ontologies
+
+Reuse definitions of concepts and relationships so different teams
+can interpret the same data consistently.
+
+[See the planned ontology listing](ontology/index.md)
+
+### Other metadata artifacts
+
+Reuse metadata that helps teams understand, connect, and govern
+components in their own EKGs.
+
+## Examples from the use case tree
+
+### Understand customer relationships
+
+Connect customer records and interactions across systems so teams
+can see who they’re serving and how those customers are connected.
+
+[Explore Client 360](use-case/client-360/index.md)
+
+### Prepare more reliable construction bids
+
+Bring together tender requirements, estimates, and lessons from past
+projects so bid teams can review assumptions and reuse expert knowledge.
+
+[Explore construction quotations](use-case/construction-project-quotations/index.md)
+
+### Trace supply chain dependencies
+
+Link suppliers, materials, and logistics routes to see where a
+disruption could affect production or delivery.
+
+[Explore supply chain management](use-case/supply-chain-management/index.md)
+
+### Reuse core records across processes
+
+Give customer onboarding and due diligence teams shared definitions
+for legal entities, addresses, and jurisdictions. Explore the reference
+data and shared concepts behind those records.
+
+[Explore core record management](use-case/core-record-management/index.md)
