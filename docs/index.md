@@ -1,8 +1,8 @@
 ---
 title: Introduction
 description: >-
-  Explore an example use case tree and see what the EKG Catalog aims
-  to share for reuse across enterprise knowledge graphs.
+  Explore an example use case tree and see plans for reusable use
+  cases, data products, datasets, ontologies, and taxonomies.
 hide:
   - navigation
   - toc
@@ -13,7 +13,7 @@ grapharch:
     - examples-from-the-use-case-tree
 ---
 
-# EKG Use Case Catalog
+# EKG Catalog
 
 We’re building a hub where anyone who runs an enterprise knowledge
 graph (EKG) can find components to reuse across projects and
@@ -51,10 +51,10 @@ can interpret the same data consistently.
 
 [See the planned ontology listing](ontology/index.md)
 
-### Other metadata artifacts
+### Taxonomies and other metadata
 
-Reuse metadata that helps teams understand, connect, and govern
-components in their own EKGs.
+Reuse taxonomies to classify data consistently and other metadata
+to understand, connect, and govern components in your EKG.
 
 ## Examples from the use case tree
 
