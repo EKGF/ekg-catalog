@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Pin the PDF title and navigation fixes until they ship in a release.
-  GRAPHARCH_REVISION: 587def68048e64af9701729e188519269cbe1df7
+  # Includes companion PDF directory chapters.
+  GRAPHARCH_REVISION: 8d51ae9e3bcc33bcb695a28c6b14988542223273
 
 jobs:
   build:
@@ -56,7 +56,21 @@ jobs:
         working-directory: catalog
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
+        run: |
+          policy="$RUNNER_TEMP/grapharch-repository-profiles.toml"
+          if ! cat > "$policy" <<'TOML'
+          [profiles."EKGF/public"]
+          owner = "EKGF"
+          fork = false
+
+          [profiles."EKGF/public".settings]
+          has_issues = true
+          TOML
+          then
+            exit 1
+          fi
+          GRAPHARCH_REPOSITORY_PROFILES="$policy" \
+            make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
 
       - name: Verify the site layout and package the custom domain
         working-directory: catalog
