@@ -1,4 +1,4 @@
-# URN --- Uniform Resource Name
+# URN — Uniform Resource Name
 
 An IETF standard: [https://datatracker.ietf.org/doc/html/rfc8141](https://datatracker.ietf.org/doc/html/rfc8141).
 
