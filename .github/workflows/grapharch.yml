@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Includes companion PDF directory chapters.
-  GRAPHARCH_REVISION: 8d51ae9e3bcc33bcb695a28c6b14988542223273
+  # Includes the documentation hero typography fix.
+  GRAPHARCH_REVISION: 9dd8bb3bbdd5cb6a1c9c2204bcb45f9137c44da1
 
 jobs:
   build:
