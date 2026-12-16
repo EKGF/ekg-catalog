@@ -1,6 +1,6 @@
 # EKG Catalog
 
-The [EKG Catalog](https://catalog.ekgf.org/) aims to share
+The [EKG Catalog](https://ekgf.org/catalog/) aims to share
 reusable components for enterprise knowledge graphs, including use cases,
 data products, datasets, ontologies, and taxonomies. The current use case
 tree illustrates what the Catalog aims to share.

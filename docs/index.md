@@ -34,7 +34,7 @@ Start from a use case another team has described and adapt it to your
 business. The Catalog will use the EKGF Use Case Tree Method and its
 supporting ontologies to describe those use cases.
 
-[Explore the Use Case Tree Method](https://method.ekgf.org/)
+[Explore the Use Case Tree Method](https://ekgf.org/method/)
 
 ### Data products and their definitions
 
